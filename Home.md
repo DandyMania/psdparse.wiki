@@ -3,9 +3,11 @@
    libpthread-2.8.0-3-mingw32-dll-2.tar.lzma  
    pthreads-w32-2.8.0-3-mingw32-dev.tar.lzma  
 
+* フォルダ構成は、libpng/zlib/psdparse すべて並列
+
 * zlib-1.2.3を落としてきてexample_d がビルド通らないのでMakefile.gccから外してビルド  
 > ./configure
-> make -f win32\Makefile.mingw all  
+> make -f win32\Makefile.gcc all  
 http://d.hatena.ne.jp/eel3/20120615/1339768796
 
 * libpng-1.2.32を落としてきて、
