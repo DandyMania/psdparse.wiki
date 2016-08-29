@@ -17,4 +17,5 @@ https://sourceforge.net/projects/libpng/files/libpng12/older-releases/1.2.32/
 > MINGW_AR      = mingw32-gcc-ar.exe   
 > MINGW_RANLIB  = mingw32-gcc-ranlib.exe   
 > MINGW_WINDRES = windres.exe   
-> CFLAGS   += -O2 -W -Wall -Wno-unused-parameter  -I$(LIBPNGW32) -I$(ZLIBW32)   
+> CFLAGS   += -O2 -W -Wall -Wno-unused-parameter  -I$(LIBPNGW32) -I$(ZLIBW32)     
+> ビルド通らないので #undef CAN_MMAP を main.c に追加
